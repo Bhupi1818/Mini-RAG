@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Mini RAG</title>
+<style>
+body{font:16px/1.5 system-ui,sans-serif;max-width:44rem;margin:auto;padding:1rem}
+input,textarea,button{font:inherit;width:100%;box-sizing:border-box;margin:.3rem 0;padding:.5rem}
+#answer,li{white-space:pre-wrap}
+</style>
+</head>
+<body>
+<h1>Mini RAG</h1>
+<h2>1. Add your text</h2>
+<input id="title" placeholder="Title">
+<textarea id="text" rows="8" placeholder="Paste text here"></textarea>
+<button id="add">Save text</button>
+<h2>2. Ask a question</h2>
+<input id="question" placeholder="Your question">
+<button id="ask">Get answer</button>
+<p id="status" role="status"></p>
+<div id="answer"></div>
+<ol id="sources"></ol>
+<small id="stats"></small>
+<script>
+const $ = id => document.getElementById(id);
+async function post(url, body, btn) {
+  btn.disabled = true;
+  $("status").textContent = "Working...";
+  const start = performance.now();
+  try {
+    const r = await fetch(url, {method: "POST",
+      headers: {"Content-Type": "application/json"}, body: JSON.stringify(body)});
+    const d = await r.json();
+    if (!r.ok) throw new Error(typeof d.detail === "string" ? d.detail : "Check your input.");
+    $("status").textContent = "Done in " + ((performance.now() - start) / 1000).toFixed(2) + " s";
+    return d;
+  } catch (e) {
+    $("status").textContent = "Error: " + e.message;
+  } finally {
+    btn.disabled = false;
+  }
+}
+$("add").onclick = async () => {
+  const d = await post("/api/ingest",
+    {title: $("title").value || "Untitled", text: $("text").value}, $("add"));
+  if (d) $("status").textContent += ", saved " + d.chunks + " chunk(s)";
+};
+$("ask").onclick = async () => {
+  $("answer").textContent = $("stats").textContent = "";
+  $("sources").replaceChildren();
+  const d = await post("/api/ask", {question: $("question").value}, $("ask"));
+  if (!d) return;
+  $("answer").textContent = d.answer;
+  for (const s of d.sources) {
+    const li = document.createElement("li");
+    li.value = s.n;
+    li.textContent = `${s.title} / ${s.section} / chunk ${s.position}\n${s.text.slice(0, 300)}`;
+    $("sources").append(li);
+  }
+  $("stats").textContent = `Server ${d.total_s} s (retrieval ${d.retrieval_s} s). ` +
+    `Tokens: ${d.tokens_in} in, ${d.tokens_out} out. LLM cost about $${d.cost_usd.toFixed(6)}`;
+};
+</script>
+</body>
+</html>
