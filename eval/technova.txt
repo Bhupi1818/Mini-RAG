@@ -1,0 +1,119 @@
+# TECHNOVA AI PRIVATE LIMITED
+## AI AGENT TESTING DOCUMENT
+
+### PART 1: COMPANY KNOWLEDGE BASE
+
+**1. Company Overview**
+
+TechNova AI Private Limited is an Indian technology startup founded in 2021 by Rahul Sharma and Priya Verma. Its headquarters is located in Bengaluru, Karnataka.
+
+The company develops AI-powered software solutions for businesses, focusing on machine learning, natural language processing, automation, and data analytics.
+
+The company currently has 120 employees and serves more than 85 business clients across India.
+
+**2. Products and Services**
+
+**Product A: NovaChat**
+- AI-powered customer support chatbot.
+- Supports English, Hindi, and Tamil.
+- Average response time: 1.2 seconds.
+- Monthly subscription: ₹2,999.
+- Designed primarily for e-commerce businesses.
+
+**Product B: NovaAnalytics**
+- Business intelligence and data visualization platform.
+- Generates automated business reports.
+- Supports CSV, Excel, and SQL databases.
+- Monthly subscription: ₹4,999.
+- Designed primarily for small and medium-sized businesses.
+
+**Product C: NovaRecruit**
+- AI-powered recruitment platform.
+- Analyzes resumes and matches candidates with job descriptions.
+- Can process approximately 500 resumes per hour.
+- Monthly subscription: ₹7,999.
+- Designed primarily for HR departments.
+
+**3. Employee Information**
+
+The company has 120 employees distributed across the following departments:
+
+- Engineering: 45 employees.
+- Data Science: 20 employees.
+- Marketing: 15 employees.
+- Sales: 18 employees.
+- Human Resources: 7 employees.
+- Customer Support: 15 employees.
+
+Engineering and Data Science teams work together on AI model development.
+
+**4. Internship Program**
+
+TechNova AI offers internships for students and recent graduates.
+
+Internship details:
+- Duration: 6 months.
+- Work mode: Hybrid.
+- Working hours: 10 AM – 6 PM.
+- Working days: Monday to Friday.
+- Monthly stipend: ₹15,000 for technical interns.
+- PPO: Based on performance and available positions.
+
+Available positions:
+1. AI/ML Intern.
+2. Python Developer Intern.
+3. Data Analyst Intern.
+4. Frontend Developer Intern.
+5. Business Development Intern.
+
+AI/ML Intern eligibility:
+- Knowledge of Python.
+- Basic understanding of machine learning.
+- Familiarity with NumPy, Pandas, and Scikit-learn.
+- Knowledge of NLP or LLMs is an advantage.
+
+Selection process:
+1. Resume screening.
+2. Technical assessment.
+3. HR interview.
+
+**5. Financial Information**
+
+Company revenue:
+
+- FY 2023–24: ₹2.5 crore.
+- FY 2024–25: ₹3.8 crore.
+- FY 2025–26: ₹5.2 crore.
+
+The company allocates approximately 25% of its annual revenue to research and development (R&D).
+
+**6. Customer Information**
+
+TechNova AI currently serves 85 business clients.
+
+Client distribution:
+- E-commerce: 35 clients.
+- Healthcare: 20 clients.
+- Education: 15 clients.
+- Banking and Finance: 10 clients.
+- Other industries: 5 clients.
+
+Customer satisfaction rate is approximately 92%.
+
+**7. Company Policies**
+
+- Employees must maintain customer data confidentiality.
+- Employees cannot share internal source code externally without authorization.
+- Interns must submit weekly progress reports.
+- Employees receive 20 paid leaves annually.
+- Remote work requires manager approval.
+- Customer complaints should receive an initial response within 24 hours.
+
+**8. Future Plans**
+
+The company plans to:
+- Launch NovaChat 2.0 by December 2027.
+- Expand into international markets by 2028.
+- Hire 40 additional employees.
+- Develop multilingual AI voice assistants.
+- Improve its existing AI models using customer feedback.
